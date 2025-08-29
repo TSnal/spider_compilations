@@ -1,5 +1,5 @@
 window = global;
-const CryptoJS = require("crypto-js"); //不
+const CryptoJS = require("crypto-js"); //
 
 
 var let ;
